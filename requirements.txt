@@ -1,0 +1,6 @@
+# Python 3.10 recommended (required for mediapipe==0.10.21 mp.solutions API)
+mediapipe==0.10.21
+pygame-ce==2.5.8
+cvzone==1.6.1
+opencv-contrib-python==4.11.0.86
+numpy==1.26.4
